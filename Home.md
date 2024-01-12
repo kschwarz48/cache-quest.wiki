@@ -4,11 +4,11 @@ Welcome to the Game Design Document (GDD) for *Cache Quest*. This document serve
 
 ## Table of Contents
 
-- [Game Overview](#game-overview)
+- [Game Overview](wiki/Game-Overview)
 - [Gameplay](#gameplay)
-- [MainTown Hub](#maintown-hub)
-- [Portals and Level Sequences](#portals-and-level-sequences)
-- [Final Realm](#final-realm)
+- [MainTown Hub](wiki/MainTown-Hub)
+- [Portals and Level Sequences](wiki/Portals-and-Level-Sequences)
+- [Final Realm](wiki/Final-Realm)
 - [Art and Sound Design](#art-and-sound-design)
 - [User Interface](#user-interface)
 - [Technical Details](#technical-details)
