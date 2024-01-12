@@ -16,7 +16,7 @@ Welcome to the Game Design Document (GDD) for *Cache Quest*. This document serve
 
 ## Game Overview
 
-[Link to Game Overview Page]
+[Game Overview](wiki/Game-Overview)
 
 A brief description of the game, including its genre and core concept.
 
@@ -28,19 +28,19 @@ Details about the game's objective, core mechanics, and control scheme.
 
 ## MainTown Hub
 
-[Link to MainTown Hub Page]
+[MainTown Hub](wiki/MainTown-Hub)
 
 Information about the central hub of the game, including key locations and NPC interactions.
 
 ## Portals and Level Sequences
 
-[Link to Portals and Levels Page]
+[Portals and Level Sequences](wiki/Portals-and-Level-Sequences)
 
 Description of the portal mechanics and the design of each level sequence, including the bosses.
 
 ## Final Realm
 
-[Link to Final Realm Page]
+[Final Realm](wiki/Final-Realm)
 
 Overview of the final challenges, the mechanism for unlocking the final realm, and the final boss battle.
 
